@@ -1,0 +1,76 @@
+TASK 1 - Depth First Search (DFS)
+Graph (Adjacency List)
+A: C, B, D
+B: A, C, E, G
+C: A, B, D
+D: C, A
+E: G, F, B
+F: G, E
+G: F, B
+
+DFS Traversal (Starting from A)
+Depth First Search explores as deep as possible before backtracking.
+Step-by-step:
+A - C - B - E - G - F - D
+
+Final DFS Order:
+A - C - B - E - G - F - D
+
+TASK 2 - Breadth First Search (BFS)
+Graph (same as Task 1)
+A: C, B, D
+B: A, C, E, G
+C: A, B, D
+D: C, A
+E: G, F, B
+F: G, E
+G: F, B
+
+BFS Traversal (Starting from A)
+Breadth First Search explores level by level using a queue.
+Step-by-step:
+* Start: A 
+* Level 1: C, B, D 
+* Level 2: E, G 
+* Level 3: F 
+
+Final BFS Order:
+A - C - B - D - E - G - F
+
+TASK 4 - Shortest Path (Dijkstra Algorithm)
+Problem
+Find the shortest path from Edinburgh to Dundee using Dijkstra's Algorithm.
+
+Road Network (from assignment)
+Edinburgh connects to:
+* Stirling (50) 
+* Glasgow (70) 
+* Perth (100) 
+Stirling connects to:
+* Edinburgh (50) 
+* Glasgow (50) 
+* Perth (40) 
+Glasgow connects to:
+* Edinburgh (70) 
+* Stirling (50) 
+Perth connects to:
+* Stirling (40) 
+* Edinburgh (100) 
+* Dundee (60) 
+Dundee connects to:
+* Perth (60) 
+
+Shortest Path Calculation
+Using Dijkstra's Algorithm:
+1. Start at Edinburgh 
+2. Check all possible routes 
+3. Update shortest distances step by step 
+4. Reach Dundee with minimum cost 
+
+Result
+Shortest Path:
+Edinburgh to Stirling to Perth to Dundee
+
+Total Distance:
+50 + 40 + 60 = 150
+
